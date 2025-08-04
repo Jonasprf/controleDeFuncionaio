@@ -37,6 +37,9 @@ public class FuncionarioController {
 		System.out.println("LOGRADOURO.......");
 		funcionario.getEndereco().setLogradouro(scanner.nextLine());
 		
+		System.out.println("número.........");
+		funcionario.getEndereco().setNumero(scanner.nextLine());
+		
 		System.out.println("complemento.......");
 		funcionario.getEndereco().setComplemento(scanner.nextLine());
 		
@@ -52,7 +55,12 @@ public class FuncionarioController {
 		System.out.println("CEP.........");
 		funcionario.getEndereco().setCep(scanner.nextLine());
 		
+		var funcionarioRepository = new repositories.FuncionarioRepository();
+		funcionarioRepository.inserir(funcionario);
+		
 		scanner.close();
+		
+		
 	}
 
 	
